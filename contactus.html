@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #004080;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        form input, form textarea, form button {
+            width: 100%;
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        form button {
+            background-color: #004080;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #003060;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+      <nav style="background-color: hsl(270, 15%, 5%); padding: 20px 60px;">
+        <ul style="display: flex; gap: 3%; list-style: none; margin: 0; padding: 0; justify-content: center;">
+            <li><a href="home.html" style="color: white; text-decoration: none;">Home</a></li>
+            <li><a href="aboutus.html" style="color: white; text-decoration: none;">About Us</a></li>
+            <li><a href="contactus.html" style="color: white; text-decoration: none;">Contact Us</a></li>
+            <li><a href="studentlist.html" style="color: white; text-decoration: none;">Student List</a></li>
+            <li><a href="studentregistration.html" style="color: white; text-decoration: none;">Student Registration</a></li>
+            <li><a href="signup.html" style="color: white; text-decoration: none;">Signup</a></li>
+            <li><a href="signin.html" style="color: white; text-decoration: none;">Signin</a></li>
+
+        </ul>
+    </nav>
+    </header>
+
+    <section>
+        <h2>Get in Touch</h2>
+        <form action="php/send_message.php" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="phone" placeholder="Your Phone">
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+            <p>Email: 11asresach@gmail.com</p>
+            <p>Phone: +251 932396219</p>
+            <p>Address: Addis Ababa, Ethiopia</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Student Registration System. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
